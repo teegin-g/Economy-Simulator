@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "201fc92c70d9a13e",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c289df8f1bc3999",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56d537860f15ce2a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Parking Lot - Ice Box"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7e8046d197db091b",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b26c1eebd167b7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f45c2d58285e15dd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4b59630f720d450d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a5c4ba1794c80d2c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "29a0d5c981d88232",
+    "type": "split",
+    "children": [
+      {
+        "id": "146fb8ccf6abac6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b66efbc6ab3c51f6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Parking Lot - Ice Box"
+            }
+          },
+          {
+            "id": "e9e78754f6e03246",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Parking Lot - Ice Box"
+            }
+          },
+          {
+            "id": "71ab42691f478aa6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ed153f10448068b6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9e4babe747fe08c0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Parking Lot - Ice Box"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "56d537860f15ce2a",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "Economy Simulator Ideas/Base/Project Overview.md",
+    "Economy Simulator Ideas/Base/Example Userflow.md",
+    "Economy Simulator Ideas/Base/Canvas.canvas",
+    "Economy Simulator Ideas/Base/Economy Simulator.md",
+    "Economy Simulator Ideas/Base/Concepts.md",
+    "Economy Simulator Ideas/Base/AI review.md",
+    "Economy Simulator Ideas/Gemini Summary - 12-19.md",
+    "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+    "Economy Simulator Ideas/Base",
+    "Economy Simulator Ideas/Labor Markets - Human Capital.md",
+    "Economy Simulator Ideas",
+    "Economy Simulator/Base/Project Overview.md",
+    "Economy Simulator/Base/Example Userflow.md",
+    "Economy Simulator/Base/Economy Simulator.md",
+    "Economy Simulator/Base/Concepts.md",
+    "Economy Simulator/Base/Canvas.canvas",
+    "Economy Simulator/Base/AI review.md",
+    "Economy Simulator/Base",
+    "Economy Simulator/Parking Lot - Ice Box.md",
+    "Economy Simulator/Gemini Summary - 12-19.md",
+    "Economy Simulator/Labor Markets - Human Capital.md",
+    "Economy Simulator"
+  ]
+}
