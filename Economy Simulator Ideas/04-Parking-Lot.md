@@ -1,7 +1,22 @@
+# Parking Lot
 
+> Quick capture for ideas. Use `econ-park "idea"` to add items here.
 
+---
 
-# Vague Ideations
+## Hot (next up after current focus)
+- [2025-12-31 16:48] Test idea for capital markets integration
+<!-- New items from econ-park go here -->
+
+---
+
+## Warm (interesting, revisit soon)
+
+---
+
+## Ice Box (cool ideas, no timeline)
+
+### Vague Ideations
 
 ## 1. Asset Management / Balance Sheets
 Consumers and producers should have a running inventory of assets they own. Consumers can own cash, cars, homes, investment accounts, etc. Producers own capital stock like factory equipment, as well as potentially equity in other companies? 

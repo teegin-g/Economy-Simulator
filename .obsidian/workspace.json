@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "file": "old claude envs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Parking Lot - Ice Box"
+              "title": "old claude envs"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "file": "old claude envs.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Parking Lot - Ice Box"
+              "title": "Backlinks for old claude envs"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "file": "old claude envs.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Parking Lot - Ice Box"
+              "title": "Outgoing links from old claude envs"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+                "file": "old claude envs.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Parking Lot - Ice Box"
+              "title": "Outline of old claude envs"
             }
           }
         ]
@@ -185,17 +185,34 @@
   },
   "active": "56d537860f15ce2a",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Economy Simulator Ideas/CLI-Commands-Reference.md",
+    "Economy Simulator Ideas/00-Context-Bridge.md",
+    "Economy Simulator Ideas/04-Parking-Lot.md",
+    "Economy Simulator Ideas/02-Design/Extensions/Labor Markets - Human Capital.md",
+    "Economy Simulator Ideas/05-Archive/Gemini Summary - 12-19.md",
+    "Economy Simulator Ideas/02-Design/Core/Project Overview.md",
+    "Economy Simulator Ideas/02-Design/Core/Example Userflow.md",
+    "Economy Simulator Ideas/02-Design/Core/Economy Simulator.md",
+    "Economy Simulator Ideas/02-Design/Core/Concepts.md",
+    "Economy Simulator Ideas/02-Design/Core/Canvas.canvas",
+    "Economy Simulator Ideas/02-Design/Core/AI review.md",
+    "Economy Simulator Ideas/05-Archive",
+    "Economy Simulator Ideas/03-Brainstorms",
+    "Economy Simulator Ideas/02-Design/Extensions",
+    "Economy Simulator Ideas/02-Design/Core",
+    "Economy Simulator Ideas/02-Design",
+    "Economy Simulator Ideas/01-Active",
+    "Economy Simulator Ideas/Gemini Summary - 12-19.md",
+    "Economy Simulator Ideas/Labor Markets - Human Capital.md",
+    "Economy Simulator Ideas/Parking Lot - Ice Box.md",
+    "old claude envs.md",
     "Economy Simulator Ideas/Base/Project Overview.md",
     "Economy Simulator Ideas/Base/Example Userflow.md",
     "Economy Simulator Ideas/Base/Canvas.canvas",
     "Economy Simulator Ideas/Base/Economy Simulator.md",
     "Economy Simulator Ideas/Base/Concepts.md",
     "Economy Simulator Ideas/Base/AI review.md",
-    "Economy Simulator Ideas/Gemini Summary - 12-19.md",
-    "Economy Simulator Ideas/Parking Lot - Ice Box.md",
     "Economy Simulator Ideas/Base",
-    "Economy Simulator Ideas/Labor Markets - Human Capital.md",
     "Economy Simulator Ideas",
     "Economy Simulator/Base/Project Overview.md",
     "Economy Simulator/Base/Example Userflow.md",
@@ -206,7 +223,6 @@
     "Economy Simulator/Base",
     "Economy Simulator/Parking Lot - Ice Box.md",
     "Economy Simulator/Gemini Summary - 12-19.md",
-    "Economy Simulator/Labor Markets - Human Capital.md",
     "Economy Simulator"
   ]
 }

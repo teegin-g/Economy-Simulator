@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo:*)",
+      "Bash(chmod:*)",
+      "Bash(~/.local/bin/econ-status)",
+      "Bash(~/.local/bin/econ-park:*)",
+      "Bash(~/.local/bin/econ-focus:*)",
+      "Bash(~/.local/bin/econ-update:*)",
+      "Bash(~/.local/bin/econ-context:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
