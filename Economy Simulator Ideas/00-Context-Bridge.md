@@ -9,7 +9,12 @@ Core market settlement mechanisms
 - [No decisions recorded yet]
 
 ## Open Questions
-- [ ] [No open questions yet]
+- [ ] Turn timeline: when do firms choose (price/quantity/inputs) vs when consumers observe prices and decide demand?
+- [ ] Price granularity: one price per good, or firm-specific prices/offers? If firm-specific, how is demand allocated across offers?
+- [ ] Within-tick imbalance: what happens when demand ≠ supply at posted prices? (rationing rule; unsold inventory; backorders)
+- [ ] Income generation: exogenous stipend vs wages/profits/taxes; what is the Phase 1 simplification?
+- [ ] Entry/exit micro-rule: what triggers entry/exit and on what lag?
+- [ ] Determinism boundary: what randomness is allowed (seeded only), and what must be fully deterministic?
 
 ## Key Files
 - Project Overview: `02-Design/Core/Project Overview.md`

@@ -147,10 +147,12 @@ certain industries will require a mixture of inputs instead of a generic K seen 
 ### 8.3 Capital Stock
 Since factories need machines for output, and tech companies need servers, output and capacity would be affected by existing capital stocks/inventories. A car factory could run on the same assembly line for 10+ years while an NVIDIA data center could only have an adequate server rack for 2-3 years. This in turn means production can degrade as capital inventories age, requiring replacement to maintain output.
 
-Beyond just affecting output, each year/turn, capital stocks would have a X% probability of depleting/disappearing from the inventory (representing breakdown or obsolenscence).
+Beyond just affecting output, each year/turn, capital stocks would have a X% probability of depleting/disappearing from the inventory (representing breakdown or obsolescence).
 
 ## 9 population mechanics
 the economy should able to simulate population dynamics according to various economic factors
 
 
 ### 9.1 Population growth
+ll
+
