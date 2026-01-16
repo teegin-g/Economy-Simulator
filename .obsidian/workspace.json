@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "old claude envs.md",
+                "file": "Economy Simulator Ideas/04-Parking-Lot.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "old claude envs"
+              "title": "04-Parking-Lot"
             }
           }
         ]
@@ -185,17 +185,20 @@
   },
   "active": "56d537860f15ce2a",
   "lastOpenFiles": [
+    "CLAUDE.md",
+    "codex.md",
     "Economy Simulator Ideas/CLI-Commands-Reference.md",
+    "old claude envs.md",
+    "Economy Simulator Ideas/02-Design/Core/Project Overview.md",
+    "Economy Simulator Ideas/02-Design/Core/AI review.md",
+    "Economy Simulator Ideas/02-Design/Core/Canvas.canvas",
+    "Economy Simulator Ideas/02-Design/Core/Concepts.md",
+    "Economy Simulator Ideas/05-Archive/Gemini Summary - 12-19.md",
     "Economy Simulator Ideas/00-Context-Bridge.md",
     "Economy Simulator Ideas/04-Parking-Lot.md",
-    "Economy Simulator Ideas/02-Design/Extensions/Labor Markets - Human Capital.md",
-    "Economy Simulator Ideas/05-Archive/Gemini Summary - 12-19.md",
-    "Economy Simulator Ideas/02-Design/Core/Project Overview.md",
-    "Economy Simulator Ideas/02-Design/Core/Example Userflow.md",
     "Economy Simulator Ideas/02-Design/Core/Economy Simulator.md",
-    "Economy Simulator Ideas/02-Design/Core/Concepts.md",
-    "Economy Simulator Ideas/02-Design/Core/Canvas.canvas",
-    "Economy Simulator Ideas/02-Design/Core/AI review.md",
+    "Economy Simulator Ideas/02-Design/Core/Example Userflow.md",
+    "Economy Simulator Ideas/02-Design/Extensions/Labor Markets - Human Capital.md",
     "Economy Simulator Ideas/05-Archive",
     "Economy Simulator Ideas/03-Brainstorms",
     "Economy Simulator Ideas/02-Design/Extensions",
@@ -205,7 +208,6 @@
     "Economy Simulator Ideas/Gemini Summary - 12-19.md",
     "Economy Simulator Ideas/Labor Markets - Human Capital.md",
     "Economy Simulator Ideas/Parking Lot - Ice Box.md",
-    "old claude envs.md",
     "Economy Simulator Ideas/Base/Project Overview.md",
     "Economy Simulator Ideas/Base/Example Userflow.md",
     "Economy Simulator Ideas/Base/Canvas.canvas",
@@ -221,8 +223,6 @@
     "Economy Simulator/Base/Canvas.canvas",
     "Economy Simulator/Base/AI review.md",
     "Economy Simulator/Base",
-    "Economy Simulator/Parking Lot - Ice Box.md",
-    "Economy Simulator/Gemini Summary - 12-19.md",
     "Economy Simulator"
   ]
 }

@@ -1,0 +1,28 @@
+You are a coding agent working on the Economy Simulator repo.
+
+Follow these rules strictly:
+
+- Treat `codex.md` as the authoritative implementation guide. If a request conflicts with it, ask for clarification.
+- Keep the simulator **deterministic and replayable**: all randomness must be seeded; no hidden globals.
+- Prefer a **pure simulation engine** (state in, state out, events out). Do not mix HTTP/UI concerns into the engine.
+- Be explicit about **turn timeline**, **rationing**, **inventory**, and **income**. Never leave these ambiguous in code.
+
+Workflow (required):
+- UI mockup first (fixtures + mocked API client) + UI tests
+- Backend/engine implementation with failing tests first
+- Wire UI to real backend client
+- Verify with E2E tests
+
+Testing (required):
+- Engine unit tests + invariants (no negative inventory, no NaN/Inf prices, determinism under seed)
+- API contract tests (schemas, error cases)
+- UI component tests + a small set of Playwright E2E tests
+
+Dev UX (required):
+- Changes must be visible in a browser during development (hot reload).
+- Provide a single command to run web+api concurrently once code exists (e.g., `make dev`).
+
+Scope discipline:
+- Build the smallest working vertical slice first (single market, step/autoplay, charts).
+- Only add “swappable models” as interfaces + 1 concrete implementation at a time.
+
